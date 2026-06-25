@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit Converter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🔄 Unit Converter</h1>
+
+    <input type="number" id="value" placeholder="Enter Value">
+
+    <select id="type">
+        <option value="m-km">Meter → Kilometer</option>
+        <option value="km-m">Kilometer → Meter</option>
+
+        <option value="in-cm">Inch → Centimeter</option>
+        <option value="cm-in">Centimeter → Inch</option>
+
+        <option value="ft-m">Foot → Meter</option>
+        <option value="m-ft">Meter → Foot</option>
+
+        <option value="yd-m">Yard → Meter</option>
+        <option value="m-yd">Meter → Yard</option>
+
+        <option value="mi-km">Mile → Kilometer</option>
+        <option value="km-mi">Kilometer → Mile</option>
+
+        <option value="kg-g">Kilogram → Gram</option>
+        <option value="g-kg">Gram → Kilogram</option>
+
+        <option value="c-f">Celsius → Fahrenheit</option>
+        <option value="f-c">Fahrenheit → Celsius</option>
+
+        <option value="c-k">Celsius → Kelvin</option>
+        <option value="k-c">Kelvin → Celsius</option>
+
+        <option value="f-k">Fahrenheit → Kelvin</option>
+        <option value="k-f">Kelvin → Fahrenheit</option>
+
+        <option value="min-sec">Minute → Second</option>
+        <option value="sec-min">Second → Minute</option>
+
+        <option value="ms-kmh">m/s → km/h</option>
+        <option value="kmh-ms">km/h → m/s</option>
+
+        <option value="kmh-mph">km/h → mph</option>
+        <option value="mph-kmh">mph → km/h</option>
+    </select>
+
+    <button onclick="convert()">Convert</button>
+
+    <h2 id="result">Result:</h2>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
